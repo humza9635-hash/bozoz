@@ -1,0 +1,64 @@
+{
+  "video": [
+    "video/mp4; codecs=\"avc1.42E01E\"",
+    "video/mp4; codecs=\"avc1.4D401E\"",
+    "video/mp4; codecs=\"hev1.1.6.L93.B0\"",
+    "audio/mp4; codecs=\"ac-3\"",
+    "audio/mp4; codecs=\"dtsc\"",
+    "audio/mp4; codecs=\"truehd\"",
+    "audio/mp4; codecs=\"opus\"",
+    "audio/mp4; codecs=\"flac\"",
+    "audio/mp4; codecs=\"mp3\"",
+    "audio/mp4; codecs=\"mp4a.40.2\""
+  ],
+  "decoder": [
+    {
+      "codec": "avc1.42E01E",
+      "flip": false,
+      "hardwareAcceleration": "no-preference",
+      "rotation": 0
+    },
+    {
+      "codec": "avc1.4D401E",
+      "flip": false,
+      "hardwareAcceleration": "no-preference",
+      "rotation": 0
+    },
+    {
+      "codec": "hev1.1.6.L93.B0",
+      "flip": false,
+      "hardwareAcceleration": "no-preference",
+      "rotation": 0
+    },
+    {
+      "codec": "ac-3",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    },
+    {
+      "codec": "dtsc",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    },
+    {
+      "codec": "truehd",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    },
+    {
+      "codec": "opus",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    },
+    {
+      "codec": "mp3",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    },
+    {
+      "codec": "mp4a.40.2",
+      "numberOfChannels": 2,
+      "sampleRate": 48000
+    }
+  ]
+}
